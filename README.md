@@ -1,70 +1,73 @@
-# Getting Started with Create React App
+# 🧮 Calculadora com React ⚛️
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+### Projeto da Formação React Developer — DIO 🚀
 
-## Available Scripts
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Styled Components](https://img.shields.io/badge/styled--components-DB7093?style=for-the-badge&logo=styled-components&logoColor=white)
 
-In the project directory, you can run:
+</div>
 
-### `npm start`
+---
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## 📌 Sobre o projeto
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Calculadora desenvolvida a partir do desafio **"Criando Uma Calculadora Com React"** da **Formação React Developer** da DIO (Digital Innovation One).
 
-### `npm test`
+## ✍️ Minha contribuição
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+A partir do projeto base da DIO, eu:
 
-### `npm run build`
+- ➗ Incluí a operação de **divisão**
+- ✖️ Incluí a operação de **multiplicação**
+- 🎨 **Estilizei os botões e o display**, deixando o visual com a minha cara: display verde 🟢 e botões pretos ⚫
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## ✨ Funcionalidades
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+- ➕ Adição
+- ➖ Subtração
+- ✖️ Multiplicação
+- ➗ Divisão
+- 🧹 Botão de limpar (C)
+- 🔢 Números decimais
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## 🛠️ Tecnologias utilizadas
 
-### `npm run eject`
+- ⚛️ **React** — componentes e estado com `useState`
+- 🟨 **JavaScript** — lógica das operações
+- 💅 **styled-components** — estilização dos componentes
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## ▶️ Como rodar o projeto
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+```bash
+# Clone o repositório
+git clone https://github.com/CharlesRochaGit/trilha-react-desafio01-calculadora.git
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+# Entre na pasta
+cd trilha-react-desafio01-calculadora
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+# Instale as dependências
+npm install
 
-## Learn More
+# Rode o projeto
+npm start
+```
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+Depois é só abrir 👉 http://localhost:3000 no navegador.
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+> ⚠️ Se der erro de módulo `styled-components` não encontrado, rode `npm install styled-components` e depois `npm start` de novo.
 
-### Code Splitting
+## 👨‍💻 Autor
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+**Charles Donato Rocha**
+🎓 Estudante de Análise e Desenvolvimento de Sistemas (UniCesumar)
+💻 Em formação front-end com React
+🐙 GitHub: [@CharlesRochaGit](https://github.com/CharlesRochaGit)
 
-### Analyzing the Bundle Size
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+<div align="center">
 
-### Making a Progressive Web App
+⭐ Se curtiu o projeto, deixa uma estrela no repositório! ⭐
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+</div>
